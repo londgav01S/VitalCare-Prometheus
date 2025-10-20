@@ -8,8 +8,12 @@ scrape_configs:
     static_configs:
       - targets: ["vitalcare-back.onrender.com"]
 
+  - job_name: "vitalcare-front"
+    metrics_path: "/"
+    scheme: https   # Front en Render HTTPS
+    static_configs:
+      - targets: ["vitalcare-jt3p.onrender.com"]
 
   - job_name: 'prometheus'
     static_configs:
       - targets: ['localhost:9090']
-
